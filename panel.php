@@ -244,8 +244,8 @@ font-size: 0.8em;
 
 // Задание логина и bcrypt/argon2-хеша пароля.
 // Сгенерировать новый хеш: php -r "echo password_hash('НовыйПароль', PASSWORD_DEFAULT), PHP_EOL;"
-$login = 'GitPlayerTV';
-$passHash = '$2y$10$T/SYpRZPx2UqLnxiZpcZDeSFL/d5ohOJ/d2UOZla62RtK7fC8Wk/m';
+$login = 'login';
+$passHash = '$2y$10$RE5mMZveCIeIkDODsZoXYu9dvK8r4oDsw8xvW5IhpX1MSV3iTniNe'; //<-- то что сгенерировалось password_hash вставить в кавычки(по умолчанию пароль - 11111)
 
 $lg = 0;
 $authError = '';
